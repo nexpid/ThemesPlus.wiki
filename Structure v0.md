@@ -20,7 +20,7 @@ Recolors icons. (this changes the color of the icon _completely_!)
 Structure:
 
 - `icons` — object, contains all the icons
-  - key — string, codename of an asset (or a [custom icon overlay](/Custom-Icon-Overlays))
+  - key — string, codename of an asset (or a [custom icon overlay](./Custom-Icon-Overlays))
   - value — [color](#the-color-system)
 
 Example:

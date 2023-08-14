@@ -1,3 +1,3 @@
 # Versions
 
-- [Version 0](/Structure-v0) (latest)
+- [Version 0](./Structure-v0) (latest)
