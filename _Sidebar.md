@@ -1,0 +1,5 @@
+- [Home](./Home.md)
+  - [Structure](./Structure.md)
+    - [Version 0](./Structure%20v0.md)
+  - [Custom Icon Overlays](./Custom%20Icon%20Overlays.md)
+  - [Iconpacks](./Iconpacks.md)
