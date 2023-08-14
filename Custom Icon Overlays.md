@@ -2,7 +2,7 @@
 
 More info about Custom Icon Overlays:
 
-- [Version 0](./Structure%20v0.md)
+- [Version 0](/Structure-v0)
 
 ## ic_new_pins
 
