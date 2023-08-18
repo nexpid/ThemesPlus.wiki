@@ -29,9 +29,9 @@ Here's a list of all available icon packs:
   </tr>
   <tr>
     <td>
-      <b>Name</b>: m3-materialyou
+      <b>Name</b>: md3
       <br />
-      <b>Description</b>: M3 MaterialYou icons for Vendetta Mod
+      <b>Description</b>: MaterialDesign3 icons for Vendetta Mod
       <br />
       <b>Authors</b>:
       <a href="https://discord.com/users/703634705152606318">panniku</a>
