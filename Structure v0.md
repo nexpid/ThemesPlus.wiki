@@ -152,8 +152,8 @@ Would look like:
 A color can be:
 
 - An array of strings, representing a hex code for each theme in this order: **dark, light, amoled, darker** (only the first color is required)
-- A string, representing a RawColor that applies to all themes (must begin with `RC_`) ([list of all RawColors](https://github.com/Gabe616/VendettaThemeUtil/blob/main/colors/latest/RawColors.json))
-- A string, representing a SemanticColor that applies to the current theme (must begin with `SC_`) ([list of all SemanticColors](https://github.com/Gabe616/VendettaThemeUtil/blob/main/colors/latest/SemanticColors.json))
+- A string, representing a RawColor that applies to all themes (must begin with `RC_`) ([list of all RawColors](https://github.com/nexpid/VendettaThemeUtil/blob/main/colors/latest/RawColors.json))
+- A string, representing a SemanticColor that applies to the current theme (must begin with `SC_`) ([list of all SemanticColors](https://github.com/nexpid/VendettaThemeUtil/blob/main/colors/latest/SemanticColors.json))
 - A string, a hex code for each theme
 
 Example: (assuming an unthemed client with dark mode)
