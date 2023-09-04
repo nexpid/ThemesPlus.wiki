@@ -1,7 +1,7 @@
 # Icon Packs
 
 Icon packs change all the icons to a different set.  
-You can suggest an icon pack by [creating an issue](), or if you have the iconpack assets, [create a pull request]()  
+You can suggest an icon pack by [creating an issue](https://github.com/nexpid/VendettaThemesPlus/issues/new/choose), or if you have the iconpack assets, [create a pull request](https://github.com/nexpid/VendettaThemesPlus/compare)  
 Here's a list of all available icon packs:
 
 <table>
@@ -15,6 +15,13 @@ Here's a list of all available icon packs:
       <b>Authors</b>:
       <a href="https://discord.com/users/581573474296791211">Rosie</a>,
       ssalggnikool
+      <details>
+        <summary>Developer Stuff</summary>
+        <b>Root URL</b>:
+        https://raw.githubusercontent.com/acquitelol/rosiecord/master/Packs/Plumpy/
+        <br />
+        <b>Icon Suffix</b>: @2x
+      </details>
     </td>
     <td>
       <b>Name</b>: rosiecord-iconsax
@@ -25,6 +32,13 @@ Here's a list of all available icon packs:
       <b>Authors</b>:
       <a href="https://discord.com/users/581573474296791211">Rosie</a>, Flower
       :3
+      <details>
+        <summary>Developer Stuff</summary>
+        <b>Root URL</b>:
+        https://raw.githubusercontent.com/acquitelol/rosiecord/master/Packs/Iconsax/
+        <br />
+        <b>Icon Suffix</b>: @2x
+      </details>
     </td>
   </tr>
   <tr>
@@ -35,6 +49,13 @@ Here's a list of all available icon packs:
       <br />
       <b>Authors</b>:
       <a href="https://discord.com/users/703634705152606318">panniku</a>
+      <details>
+        <summary>Developer Stuff</summary>
+        <b>Root URL</b>:
+        https://raw.githubusercontent.com/Panniku/vd-iconpacks/master/Packs/MaterialDesign3/
+        <br />
+        <b>Icon Suffix</b>:
+      </details>
     </td>
   </tr>
 </table>
