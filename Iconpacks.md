@@ -58,7 +58,7 @@ Here's a list of all available icon packs:
       </details>
     </td>
     <td>
-      <b>Name</b>: Deco
+      <b>Name</b>: deco
       <br />
       <b>Description</b>: Deco icons pack for Discord by Icons8
       <br />
@@ -75,7 +75,7 @@ Here's a list of all available icon packs:
   </tr>
   <tr>
     <td>
-      <b>Name</b>: Solar
+      <b>Name</b>: solar
       <br />
       <b>Description</b>: Giant icon pack as big as Solar System!
       <br />
