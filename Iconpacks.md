@@ -73,4 +73,21 @@ Here's a list of all available icon packs:
       </details>
     </td>
   </tr>
+  <tr>
+    <td>
+      <b>Name</b>: Solar
+      <br />
+      <b>Description</b>: Giant icon pack as big as Solar System!
+      <br />
+      <b>Authors</b>:
+      <a href="https://discord.com/users/807170846497570848">Moodle</a>
+      <details>
+        <summary>Developer Stuff</summary>
+        <b>Root URL</b>:
+        https://raw.githubusercontent.com/Moodzz1/discord-iconpacks/master/Packs/Solar/
+        <br />
+        <b>Icon Suffix</b>: @2x
+      </details>
+    </td>
+  </tr>
 </table>
