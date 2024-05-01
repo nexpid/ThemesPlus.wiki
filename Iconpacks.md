@@ -57,5 +57,20 @@ Here's a list of all available icon packs:
         <b>Icon Suffix</b>:
       </details>
     </td>
+    <td>
+      <b>Name</b>: Deco
+      <br />
+      <b>Description</b>: Deco icons pack for Discord by Icons8
+      <br />
+      <b>Authors</b>:
+      <a href="https://discord.com/users/455513497288310785">doraa</a>
+      <details>
+        <summary>Developer Stuff</summary>
+        <b>Root URL</b>:
+        https://raw.githubusercontent.com/dora727/doraa-revengestuff/master/Packs/Deco/
+        <br />
+        <b>Icon Suffix</b>: @2x
+      </details>
+    </td>
   </tr>
 </table>
